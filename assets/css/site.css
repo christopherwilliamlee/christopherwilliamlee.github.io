@@ -215,12 +215,14 @@ details.xp[open] > summary::before { content: "− "; }
   background: var(--surface); border: 1px solid var(--line-2); padding: 24px;
   display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between;
 }
+.price-box.launch { border: 2px solid var(--green); box-shadow: 8px 8px 0 rgba(63, 224, 161, .18); }
 .promo-tag {
-  display: inline-block; margin-bottom: 8px; padding: 4px 8px; background: rgba(63, 224, 161, .12);
-  border: 1px solid #2a6b52; color: var(--green); font-family: var(--font-px); font-size: 12px; letter-spacing: .04em;
+  display: inline-block; margin-bottom: 10px; padding: 7px 12px; background: var(--green); color: var(--bg);
+  font-family: var(--font-px); font-size: 14px; font-weight: 700; letter-spacing: .05em;
 }
-.later { color: var(--text-2); font-weight: 600; }
-.price { font-size: 40px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
+.price-later { font-size: 16px; color: var(--text-2); margin-top: 2px; }
+.price-later strong { color: var(--text); font-weight: 700; }
+.price { font-size: 48px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
 .price-actions { display: flex; flex-direction: column; gap: 10px; flex: 1 1 220px; max-width: 280px; }
 .pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; margin-bottom: 28px; }
 .pages figure { margin: 0; }
