@@ -86,7 +86,7 @@ A ideia é: você define as regras e deixa o <span class="badge badge--snakemake
 O que você vai precisar <u>antes</u>:
 
 - **WSL** (Linux no Windows) — [tutorial](/guias/plataforma/wsl)  
-- **sra-tools** (prefetch / fasterq-dump) — [sra-tools](/guias/ferramentas/sra-tools)  
+- **sra-tools** (prefetch / fasterq-dump) — [sra-tools](/guias/ferramentas/sra_tools/)  
 - **Conda (opcional, mas recomendado)** para instalar o <span class="badge badge--snakemake">Snakemake</span> — [Conda](/guias/ambientes/anaconda/)  
 
 <blockquote class="info">
@@ -792,7 +792,7 @@ Vamos de novos desafios?
 Eu não vou ensinar aqui quero que você aprenda sozinho a como
 adicionar FastQC/MultiQC como novas regras.
 
-Cada ferramenta extra que você incluir pode ter o respectivo tutorial nos seus guias. Ex.: <a href="/guias/ferramentas/sra-tools" target="_blank">sra-tools</a>, <a href="/guias/ambientes/anaconda/" target="_blank">Conda</a>, <a href="/guias/plataforma/wsl" target="_blank">WSL</a>.
+Cada ferramenta extra que você incluir pode ter o respectivo tutorial nos seus guias. Ex.: <a href="/guias/ferramentas/sra_tools/" target="_blank">sra-tools</a>, <a href="/guias/ambientes/anaconda/" target="_blank">Conda</a>, <a href="/guias/plataforma/wsl/" target="_blank">WSL</a>.
 
 Qualquer dúvida que você tiver, pode me chamar no linkedin ou qualquer outra rede social ou até por e-mail ou sinal de fumaça! 
 Que os jogos comecem!

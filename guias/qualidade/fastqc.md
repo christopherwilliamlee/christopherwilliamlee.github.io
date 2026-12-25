@@ -25,9 +25,9 @@ permalink: /guias/qualidade/fastqc/
 
 O que você vai precisar <u>antes</u>:
 
-- **Conda**: caso ainda não conheça ou não tenha instalado, confira o <a href="/guias/ambientes/anaconda.md" target="_blank">tutorial de instalação</a>.  
-- **WSL**: se você ainda não usa o Windows Subsystem for Linux, veja o <a href="/guias/plataforma/wsl.md" target="_blank">passo a passo aqui</a>.  
-- **SRA-Tools**: necessário para baixar arquivos FASTQ diretamente de bancos públicos como o ENA/SRA. Veja o <a href="/guias/ferramentas/sra_tools.md" target="_blank">tutorial aqui</a>.  
+- **Conda**: caso ainda não conheça ou não tenha instalado, confira o <a href="/guias/ambientes/anaconda/" target="_blank">tutorial de instalação</a>.  
+- **WSL**: se você ainda não usa o Windows Subsystem for Linux, veja o <a href="/guias/plataforma/wsl/" target="_blank">passo a passo aqui</a>.  
+- **SRA-Tools**: necessário para baixar arquivos FASTQ diretamente de bancos públicos como o ENA/SRA. Veja o <a href="/guias/ferramentas/sra_tools/" target="_blank">tutorial aqui</a>.  
 
 Neste guia, <u>você vai</u>:
 
@@ -118,7 +118,7 @@ Você pode baixar um exemplo pequeno do ENA/SRA, como o <code>SRR34840432</code>
 
 Para isso, será necessário usar o <strong>SRA-Tools</strong>.  
 Caso ainda não conheça ou não tenha instalado, confira o 
-<a href="/guias/ferramentas/sra-tools/" target="_blank">tutorial completo aqui</a>.
+<a href="/guias/ferramentas/sra_tools/" target="_blank">tutorial completo aqui</a>.
 </blockquote>
 
 

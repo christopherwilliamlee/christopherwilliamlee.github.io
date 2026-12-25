@@ -27,15 +27,11 @@
   {%- assign sm  = '/guias/ambientes/snakemake/' -%}
   {%- assign nf  = '/guias/ambientes/nextflow/' -%}
   {%- assign dc  = '/guias/ambientes/docker/' -%}
-  {%- assign bcl = '/guias/conversores/bcl2fastq/' -%}
   {%- assign wsl = '/guias/plataforma/wsl/' -%}
   {%- assign fq  = '/guias/qualidade/fastqc/' -%}
   {%- assign flc = '/guias/qualidade/falco/' -%}
   {%- assign mqc  = '/guias/qualidade/multiqc/' -%}
   {%- assign gs = '/guias/meus_projetos/google_sheets/' -%}
-  {%- assign bw = '/guias/bitcoin/bluewallet/' -%}
-  {%- assign tg = '/guias/aparadores/trimgalore/' -%}
-  {%- assign tm = '/guias/aparadores/trimmomatic/' -%}
   {%- assign fqp = '/guias/aparadores/fastp/' -%}
 
   <!-- HEADER -->
@@ -79,8 +75,6 @@
 
         <details class="side-group" open>
           <summary>Aparadores</summary>
-          <a href="{{ tg | relative_url }}" class="side-item {% if current == tg %}active{% endif %}">Trimgalore</a>
-          <a href="{{ tm | relative_url }}" class="side-item {% if current == tm %}active{% endif %}">Trimmomatic</a>
           <a href="{{ fqp | relative_url }}" class="side-item {% if current == fqp %}active{% endif %}">FASTP</a>
         </details>
 
@@ -90,11 +84,6 @@
           <a href="{{ sm | relative_url }}" class="side-item {% if current == sm %}active{% endif %}">Snakemake</a>
           <a href="{{ nf | relative_url }}" class="side-item {% if current == nf %}active{% endif %}">Nextflow</a>
           <a href="{{ dc | relative_url }}" class="side-item {% if current == dc %}active{% endif %}">Docker</a>
-        </details>
-
-        <details class="side-group">
-          <summary>Conversor de arquivos</summary>
-          <a href="{{ bcl | relative_url }}" class="side-item {% if current == bcl %}active{% endif %}">BCL2fastq</a>
         </details>
 
         <details class="side-group">
@@ -112,11 +101,6 @@
         <details class="side-group">
           <summary>Meus projetos</summary>
           <a href="{{ gs  | relative_url }}" class="side-item {% if current == gs  %}active{% endif %}">Google Sheets</a>
-        </details>
-
-        <details class="side-group">
-          <summary>Bitcoin</summary>
-          <a href="{{ bw  | relative_url }}" class="side-item {% if current == bw  %}active{% endif %}">Bluewallet</a>
         </details>
       </aside>
 
