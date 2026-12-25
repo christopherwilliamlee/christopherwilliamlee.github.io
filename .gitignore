@@ -1,0 +1,16 @@
+# Site gerado. O GitHub Pages compila o Jekyll a partir do código-fonte,
+# então o _site/ versionado era peso morto e saía desatualizado.
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# Dependências Ruby instaladas localmente por `bundle install --path vendor/bundle`.
+# O Gemfile.lock continua versionado: é ele que fixa as versões.
+vendor/
+.bundle/
+
+# Configurações locais de ferramentas
+.claude/
+
+# Metadados que o Windows grava ao baixar um arquivo
+*:Zone.Identifier
