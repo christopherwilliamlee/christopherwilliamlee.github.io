@@ -24,7 +24,7 @@ O que você vai precisar <u>antes</u>:
 
 - **Conda** — [instalação aqui](/guias/ambientes/anaconda/)  
 - **WSL/Linux** — [tutorial aqui](/guias/plataforma/wsl)  
-- **SRA-Tools** — útil para baixar FASTQs públicos ([guia](/guias/ferramentas/sra-tools))  
+- **SRA-Tools** — útil para baixar FASTQs públicos ([guia](/guias/ferramentas/sra_tools/))  
 
 ---
 
@@ -166,7 +166,7 @@ Se a amostra for paired-end, use o comando para separar os arquivos:
 <p>
 Pronto! Agora que você tem os arquivos descompactados e separados, pode começar a fazer a análise com as ferramentas de controle de qualidade 
 <a href="/guias/qualidade/fastqc/" target="_blank">FastQC</a>, 
-<a href="/guias/trimmagem/fastp/" target="_blank">Fastp</a> e 
+<a href="/guias/aparadores/fastp/" target="_blank">Fastp</a> e 
 <a href="/guias/qualidade/falco/" target="_blank">Falco</a>.
 </p>
 

@@ -54,7 +54,7 @@ O que você vai precisar <u>antes</u>:
 
 - **Conda** — [instalação aqui](/guias/ambientes/anaconda/)  
 - **WSL/Linux** — [tutorial aqui](/guias/plataforma/wsl)  
-- **SRA-Tools** — útil para baixar FASTQs públicos ([guia](/guias/ferramentas/sra-tools))  
+- **SRA-Tools** — útil para baixar FASTQs públicos ([guia](/guias/ferramentas/sra_tools/))  
 
 <p>
   Neste guia vamos montar um <span class="tooltip"><strong>pipeline completo de controle de qualidade</strong>
@@ -94,7 +94,7 @@ tar -xvzf analise_dados.tgz
 <blockquote class="info">
 Os arquivos de exemplo disponibilizados no Drive servem apenas para facilitar a prática das aulas.  
 Se preferir, você pode usar <strong><u>seus próprios dados</u></strong> ou até baixar FASTQs públicos pelo 
-<a href="/guias/ferramentas/sra-tools/" target="_blank">SRA-Tools</a>.  
+<a href="/guias/ferramentas/sra_tools/" target="_blank">SRA-Tools</a>.  
 </blockquote>
 
 Crie a estrutura de pastas:

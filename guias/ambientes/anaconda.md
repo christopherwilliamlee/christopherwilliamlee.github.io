@@ -32,7 +32,7 @@ E não para por aí: o <span class="badge badge--conda">Conda</span> não se lim
 O que você vai precisar <u>antes</u>:
 
 - **WSL/Ubuntu** — <a href="/guias/plataforma/wsl/" target="_blank">tutorial aqui</a>;
-- **Terminal (WSL)** — PowerShell/Prompt só para baixar/abrir o WSL quando necessário (Caso não tenha instalado ainda, você pode acessar o tutorial <a href="/guias/plataforma/wsl">aqui</a>).
+- **Terminal (WSL)** — PowerShell/Prompt só para baixar/abrir o WSL quando necessário (Caso não tenha instalado ainda, você pode acessar o tutorial <a href="/guias/plataforma/wsl/">aqui</a>).
 
 ---
 
